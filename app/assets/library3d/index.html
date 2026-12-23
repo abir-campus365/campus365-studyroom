@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<style>
+@font-face{font-family:"Baloo Da 2";src:url(../fonts/BalooDa2.ttf);font-weight:400 800}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body,#stage{height:100%;margin:0;overflow:hidden;background:#fff}
+#stage{position:relative}#stage canvas{position:absolute;inset:0;display:block;touch-action:none}
+.p3{position:absolute;left:0;top:0;width:44px;height:50px;border:0;padding:0;background:none;display:grid;place-items:start center;will-change:transform}
+.p3 svg{width:40px;height:40px;padding:9px;background:var(--c);color:#fff;border-radius:14px;box-shadow:0 0 0 2.5px #fff,0 4px 8px #171a3a40;box-sizing:border-box}
+.p3::after{content:"";position:absolute;top:37px;width:11px;height:11px;background:var(--c);rotate:45deg;border:solid #fff;border-width:0 2.5px 2.5px 0}
+.b3{position:absolute;left:0;top:0;width:36px;height:32px;background:#fff;border-radius:12px;display:grid;place-items:center;pointer-events:none;box-shadow:0 3px 7px #171a3a33}
+.b3 svg{width:20px;stroke:#171a3a}
+svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+</style></head>
+<body><div id="stage"></div>
+<script src="three.min.js"></script><script src="lib3d.js"></script><script src="bridge.js"></script>
+</body></html>

@@ -1,0 +1,470 @@
+[
+ {
+  "id": "physics0",
+  "subject": "physics",
+  "question": "A car starts from rest and accelerates at 2 m/s² for 5 s. What is its speed?",
+  "options": [
+   "2.5 m/s",
+   "7 m/s",
+   "10 m/s",
+   "25 m/s"
+  ],
+  "answer": 2,
+  "why": "v = u + at = 0 + 2 × 5 = 10 m/s."
+ },
+ {
+  "id": "physics1",
+  "subject": "physics",
+  "question": "What is the SI unit of electric charge?",
+  "options": [
+   "Coulomb",
+   "Ampere",
+   "Volt",
+   "Ohm"
+  ],
+  "answer": 0,
+  "why": "Charge is measured in coulombs. One ampere is one coulomb per second."
+ },
+ {
+  "id": "physics2",
+  "subject": "physics",
+  "question": "A ball is thrown straight up. What is its acceleration at the highest point?",
+  "options": [
+   "Zero",
+   "9.8 m/s² downward",
+   "9.8 m/s² upward",
+   "It keeps changing"
+  ],
+  "answer": 1,
+  "why": "The speed is zero there, but gravity still pulls down at 9.8 m/s²."
+ },
+ {
+  "id": "physics3",
+  "subject": "physics",
+  "question": "What is the SI unit of power?",
+  "options": [
+   "Joule",
+   "Newton",
+   "Watt",
+   "Pascal"
+  ],
+  "answer": 2,
+  "why": "One watt is one joule per second."
+ },
+ {
+  "id": "physics4",
+  "subject": "physics",
+  "question": "A 10 N force moves a box 3 m along its direction. How much work is done?",
+  "options": [
+   "3 J",
+   "13 J",
+   "30 J",
+   "300 J"
+  ],
+  "answer": 2,
+  "why": "W = F × d = 10 × 3 = 30 J."
+ },
+ {
+  "id": "chemistry0",
+  "subject": "chemistry",
+  "question": "How many times more H⁺ does a pH 3 solution have than a pH 5 one?",
+  "options": [
+   "2",
+   "20",
+   "100",
+   "1000"
+  ],
+  "answer": 2,
+  "why": "Each pH step is a factor of 10, so two steps are 10 × 10 = 100."
+ },
+ {
+  "id": "chemistry1",
+  "subject": "chemistry",
+  "question": "What is the atomic number of sodium?",
+  "options": [
+   "9",
+   "11",
+   "12",
+   "19"
+  ],
+  "answer": 1,
+  "why": "Sodium (Na) has 11 protons."
+ },
+ {
+  "id": "chemistry2",
+  "subject": "chemistry",
+  "question": "What shape is a methane molecule?",
+  "options": [
+   "Linear",
+   "Bent",
+   "Flat square",
+   "Tetrahedral"
+  ],
+  "answer": 3,
+  "why": "Four bonding pairs spread out evenly around carbon."
+ },
+ {
+  "id": "chemistry3",
+  "subject": "chemistry",
+  "question": "Which gas makes up most of the air?",
+  "options": [
+   "Oxygen",
+   "Nitrogen",
+   "Argon",
+   "Carbon dioxide"
+  ],
+  "answer": 1,
+  "why": "Dry air is about 78% nitrogen."
+ },
+ {
+  "id": "chemistry4",
+  "subject": "chemistry",
+  "question": "What is the oxidation number of oxygen in water?",
+  "options": [
+   "+2",
+   "0",
+   "−1",
+   "−2"
+  ],
+  "answer": 3,
+  "why": "Each hydrogen is +1, so oxygen is −2 to balance."
+ },
+ {
+  "id": "biology0",
+  "subject": "biology",
+  "question": "Which part of a cell makes most of its ATP?",
+  "options": [
+   "Nucleus",
+   "Mitochondrion",
+   "Ribosome",
+   "Golgi body"
+  ],
+  "answer": 1,
+  "why": "Aerobic respiration in mitochondria makes most of the ATP."
+ },
+ {
+  "id": "biology1",
+  "subject": "biology",
+  "question": "How many chromosomes are in a normal human body cell?",
+  "options": [
+   "23",
+   "44",
+   "46",
+   "48"
+  ],
+  "answer": 2,
+  "why": "There are 23 pairs, which makes 46."
+ },
+ {
+  "id": "biology2",
+  "subject": "biology",
+  "question": "Which pigment captures light for photosynthesis?",
+  "options": [
+   "Chlorophyll",
+   "Haemoglobin",
+   "Melanin",
+   "Keratin"
+  ],
+  "answer": 0,
+  "why": "Chlorophyll absorbs mostly red and blue light."
+ },
+ {
+  "id": "biology3",
+  "subject": "biology",
+  "question": "Which blood cells carry oxygen?",
+  "options": [
+   "Red cells",
+   "White cells",
+   "Platelets",
+   "Lymphocytes"
+  ],
+  "answer": 0,
+  "why": "Red cells are packed with haemoglobin, which binds oxygen."
+ },
+ {
+  "id": "biology4",
+  "subject": "biology",
+  "question": "Which DNA base pairs with adenine?",
+  "options": [
+   "Guanine",
+   "Cytosine",
+   "Thymine",
+   "Uracil"
+  ],
+  "answer": 2,
+  "why": "In DNA, A pairs with T and G pairs with C."
+ },
+ {
+  "id": "math0",
+  "subject": "math",
+  "question": "If f(x) = x³, what is f′(2)?",
+  "options": [
+   "6",
+   "8",
+   "12",
+   "16"
+  ],
+  "answer": 2,
+  "why": "f′(x) = 3x², so f′(2) = 3 × 4 = 12."
+ },
+ {
+  "id": "math1",
+  "subject": "math",
+  "question": "What is log₂ 32?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "16"
+  ],
+  "answer": 1,
+  "why": "2⁵ = 32."
+ },
+ {
+  "id": "math2",
+  "subject": "math",
+  "question": "Two fair dice are rolled. What is the chance the total is 7?",
+  "options": [
+   "1/12",
+   "1/9",
+   "1/6",
+   "1/4"
+  ],
+  "answer": 2,
+  "why": "6 of the 36 outcomes add up to 7."
+ },
+ {
+  "id": "math3",
+  "subject": "math",
+  "question": "What is the sum of the roots of x² − 5x + 6 = 0?",
+  "options": [
+   "−5",
+   "1",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "why": "The sum of the roots is −b/a = 5. The roots are 2 and 3."
+ },
+ {
+  "id": "math4",
+  "subject": "math",
+  "question": "What is ∫ 2x dx?",
+  "options": [
+   "x² + C",
+   "2x² + C",
+   "2 + C",
+   "x + C"
+  ],
+  "answer": 0,
+  "why": "The derivative of x² is 2x."
+ },
+ {
+  "id": "english0",
+  "subject": "english",
+  "question": "Which word is closest to “abundant”?",
+  "options": [
+   "Plentiful",
+   "Rare",
+   "Ancient",
+   "Careful"
+  ],
+  "answer": 0,
+  "why": "Abundant means existing in large amounts."
+ },
+ {
+  "id": "english1",
+  "subject": "english",
+  "question": "She has lived here ___ 2019.",
+  "options": [
+   "for",
+   "from",
+   "since",
+   "by"
+  ],
+  "answer": 2,
+  "why": "Use “since” with a starting point in time."
+ },
+ {
+  "id": "english2",
+  "subject": "english",
+  "question": "Neither of the boys ___ ready.",
+  "options": [
+   "are",
+   "is",
+   "were",
+   "have"
+  ],
+  "answer": 1,
+  "why": "“Neither” takes a singular verb in formal English."
+ },
+ {
+  "id": "english3",
+  "subject": "english",
+  "question": "Which word is the opposite of “expand”?",
+  "options": [
+   "Extend",
+   "Contract",
+   "Explain",
+   "Increase"
+  ],
+  "answer": 1,
+  "why": "To contract means to become smaller."
+ },
+ {
+  "id": "english4",
+  "subject": "english",
+  "question": "He is good ___ mathematics.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "answer": 2,
+  "why": "We say “good at” a skill or subject."
+ },
+ {
+  "id": "bangla0",
+  "subject": "bangla",
+  "question": "“অগ্নিবীণা” কাব্যগ্রন্থের কবি কে?",
+  "options": [
+   "জসীমউদ্‌দীন",
+   "কাজী নজরুল ইসলাম",
+   "জীবনানন্দ দাশ",
+   "শামসুর রাহমান"
+  ],
+  "answer": 1,
+  "why": "অগ্নিবীণা কাজী নজরুল ইসলামের প্রথম কাব্যগ্রন্থ, প্রকাশ ১৯২২।"
+ },
+ {
+  "id": "bangla1",
+  "subject": "bangla",
+  "question": "রবীন্দ্রনাথ ঠাকুর কোন সালে নোবেল পুরস্কার পান?",
+  "options": [
+   "১৯০৫",
+   "১৯১১",
+   "১৯১৩",
+   "১৯২১"
+  ],
+  "answer": 2,
+  "why": "তিনি ১৯১৩ সালে সাহিত্যে নোবেল পুরস্কার পান।"
+ },
+ {
+  "id": "gk0",
+  "subject": "gk",
+  "question": "When is International Mother Language Day?",
+  "options": [
+   "21 February",
+   "26 March",
+   "14 April",
+   "16 December"
+  ],
+  "answer": 0,
+  "why": "It honours the Language Movement of 1952."
+ },
+ {
+  "id": "gk1",
+  "subject": "gk",
+  "question": "When is Victory Day in Bangladesh?",
+  "options": [
+   "21 February",
+   "26 March",
+   "14 April",
+   "16 December"
+  ],
+  "answer": 3,
+  "why": "Bangladesh won the Liberation War on 16 December 1971."
+ },
+ {
+  "id": "gk2",
+  "subject": "gk",
+  "question": "Which is the largest ocean?",
+  "options": [
+   "Atlantic",
+   "Indian",
+   "Arctic",
+   "Pacific"
+  ],
+  "answer": 3,
+  "why": "The Pacific is the largest and deepest ocean."
+ },
+ {
+  "id": "business0",
+  "subject": "business",
+  "question": "Assets = Liabilities + ?",
+  "options": [
+   "Revenue",
+   "Owner’s equity",
+   "Expenses",
+   "Cash"
+  ],
+  "answer": 1,
+  "why": "This is the basic accounting equation."
+ },
+ {
+  "id": "business1",
+  "subject": "business",
+  "question": "You buy for Tk 200 and sell for Tk 250. What is the profit on cost?",
+  "options": [
+   "20%",
+   "25%",
+   "50%",
+   "80%"
+  ],
+  "answer": 1,
+  "why": "Profit is 50, and 50 ÷ 200 = 25%."
+ },
+ {
+  "id": "business2",
+  "subject": "business",
+  "question": "Which one is a current asset?",
+  "options": [
+   "Land",
+   "Building",
+   "Machinery",
+   "Cash"
+  ],
+  "answer": 3,
+  "why": "Current assets are cash or things soon turned into cash."
+ },
+ {
+  "id": "ict0",
+  "subject": "ict",
+  "question": "What is binary 1011 in decimal?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "13"
+  ],
+  "answer": 2,
+  "why": "8 + 0 + 2 + 1 = 11."
+ },
+ {
+  "id": "ict1",
+  "subject": "ict",
+  "question": "Which HTML tag makes a link?",
+  "options": [
+   "<a>",
+   "<p>",
+   "<img>",
+   "<li>"
+  ],
+  "answer": 0,
+  "why": "The anchor tag <a> uses href to point to a page."
+ },
+ {
+  "id": "ict2",
+  "subject": "ict",
+  "question": "How many bits are in one byte?",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "answer": 1,
+  "why": "One byte is 8 bits."
+ }
+]

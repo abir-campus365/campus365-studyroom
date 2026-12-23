@@ -1,0 +1,213 @@
+{
+ "tags": [
+  {
+   "key": "physics",
+   "icon": "atom",
+   "color": "#0a7cff"
+  },
+  {
+   "key": "chemistry",
+   "icon": "flask",
+   "color": "#ff7a2f"
+  },
+  {
+   "key": "biology",
+   "icon": "leaf",
+   "color": "#00b894"
+  },
+  {
+   "key": "math",
+   "icon": "pi",
+   "color": "#7c3aed"
+  },
+  {
+   "key": "english",
+   "icon": "abc",
+   "color": "#ec4899"
+  },
+  {
+   "key": "bangla",
+   "icon": "book",
+   "color": "#ff4d5e"
+  },
+  {
+   "key": "gk",
+   "icon": "globe",
+   "color": "#00a9c7"
+  },
+  {
+   "key": "business",
+   "icon": "coin",
+   "color": "#ffb300"
+  },
+  {
+   "key": "ict",
+   "icon": "code",
+   "color": "#5b5bf0"
+  },
+  {
+   "key": "medical",
+   "icon": "plus",
+   "color": "#ff4d5e"
+  },
+  {
+   "key": "engineering",
+   "icon": "bolt",
+   "color": "#ff7a2f"
+  },
+  {
+   "key": "focus",
+   "icon": "quiet",
+   "color": "#00a9c7"
+  }
+ ],
+ "tools": [
+  {
+   "key": "read",
+   "label": "Read",
+   "icon": "book",
+   "color": "#0a6cf0"
+  },
+  {
+   "key": "practice",
+   "label": "Practice",
+   "icon": "edit",
+   "color": "#008f70"
+  },
+  {
+   "key": "mock",
+   "label": "Mock test",
+   "icon": "clock",
+   "color": "#7c3aed"
+  },
+  {
+   "key": "cards",
+   "label": "Flash cards",
+   "icon": "cards",
+   "color": "#d92f78"
+  },
+  {
+   "key": "battle",
+   "label": "Battle",
+   "icon": "bolt",
+   "color": "#e5364a"
+  },
+  {
+   "key": "forum",
+   "label": "Doubts",
+   "icon": "ask",
+   "color": "#b35c00"
+  },
+  {
+   "key": "ai",
+   "label": "CampusMate",
+   "icon": "bot",
+   "color": "#00829b"
+  },
+  {
+   "key": "stats",
+   "label": "Progress",
+   "icon": "chart",
+   "color": "#4a4fc4"
+  },
+  {
+   "key": "group",
+   "label": "Group study",
+   "icon": "folk",
+   "color": "#c9471b"
+  }
+ ],
+ "kinds": [
+  {
+   "key": "file",
+   "label": "File",
+   "color": "#0a6cf0",
+   "icon": "file"
+  },
+  {
+   "key": "link",
+   "label": "Link",
+   "color": "#7c3aed",
+   "icon": "link"
+  },
+  {
+   "key": "video",
+   "label": "Video",
+   "color": "#e5364a",
+   "icon": "video"
+  },
+  {
+   "key": "note",
+   "label": "Note",
+   "color": "#ffc20a",
+   "icon": "note"
+  }
+ ],
+ "unlocks": {
+  "2": "a plant",
+  "3": "a lamp",
+  "4": "a cat",
+  "5": "a globe",
+  "6": "fairy lights"
+ },
+ "events": [
+  {
+   "icon": "book",
+   "text": "is reading the notes"
+  },
+  {
+   "icon": "check",
+   "text": "solved 3 in a row"
+  },
+  {
+   "icon": "bolt",
+   "text": "finished a battle"
+  },
+  {
+   "icon": "clock",
+   "text": "started a focus session"
+  },
+  {
+   "icon": "ask",
+   "text": "asked: can someone explain the last one?"
+  },
+  {
+   "icon": "fire",
+   "text": "kept a 5 day streak"
+  },
+  {
+   "icon": "note",
+   "text": "made a new flash card"
+  },
+  {
+   "icon": "check",
+   "text": "fixed an old mistake"
+  }
+ ],
+ "personColors": [
+  "#ff4d5e",
+  "#ffb300",
+  "#00b894",
+  "#0a7cff",
+  "#7c3aed",
+  "#ec4899",
+  "#ff7a2f",
+  "#00a9c7"
+ ],
+ "wallColors": [
+  "#8fb8ff",
+  "#ffb199",
+  "#8ee6c8",
+  "#c3a6ff",
+  "#ffb8de",
+  "#ffe08a"
+ ],
+ "personStyles": [
+  "Headphones",
+  "Graduation cap",
+  "Hijab",
+  "Glasses",
+  "Winter hat",
+  "Hair bun"
+ ]
+}

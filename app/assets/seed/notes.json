@@ -1,0 +1,164 @@
+[
+ {
+  "subject": "physics",
+  "title": "Motion in three ideas",
+  "pages": [
+   {
+    "heading": "Velocity and acceleration",
+    "body": "Velocity tells you how fast something moves and in which direction. Acceleration tells you how quickly that velocity changes. A car going from 0 to 10 m/s in 5 seconds accelerates at 2 m/s²."
+   },
+   {
+    "heading": "The equations to know",
+    "body": "For steady acceleration: v = u + at, s = ut + ½at² and v² = u² + 2as. Write down what you know, then choose the equation with only one unknown."
+   },
+   {
+    "heading": "Objects in the air",
+    "body": "After a throw, gravity is the only force if you ignore air. Acceleration is 9.8 m/s² downward the whole time, even at the highest point where the vertical speed is zero."
+   }
+  ]
+ },
+ {
+  "subject": "chemistry",
+  "title": "Acids, bases and pH",
+  "pages": [
+   {
+    "heading": "What pH measures",
+    "body": "pH shows how many hydrogen ions are in a solution. Below 7 is acidic, 7 is neutral and above 7 is basic at room temperature."
+   },
+   {
+    "heading": "Each step is ten times",
+    "body": "The scale is logarithmic. A pH 3 solution has 10 times more hydrogen ions than pH 4, and 100 times more than pH 5."
+   },
+   {
+    "heading": "Neutralisation",
+    "body": "An acid and a base react to make a salt and water. Hydrochloric acid with sodium hydroxide gives sodium chloride and water."
+   }
+  ]
+ },
+ {
+  "subject": "biology",
+  "title": "Inside the cell",
+  "pages": [
+   {
+    "heading": "The control room",
+    "body": "The nucleus holds DNA, the instructions for making proteins. Human body cells normally carry 46 chromosomes in 23 pairs."
+   },
+   {
+    "heading": "Power supply",
+    "body": "Mitochondria release energy from food through aerobic respiration and store it in ATP, which the cell can spend."
+   },
+   {
+    "heading": "Two kinds of division",
+    "body": "Mitosis makes two identical cells for growth and repair. Meiosis makes four cells with half the chromosomes, for reproduction."
+   }
+  ]
+ },
+ {
+  "subject": "math",
+  "title": "Derivatives made simple",
+  "pages": [
+   {
+    "heading": "What it means",
+    "body": "A derivative tells you how steep a curve is at one point. For a straight line, it is just the slope."
+   },
+   {
+    "heading": "The power rule",
+    "body": "To differentiate xⁿ, bring the power down and reduce it by one. So x³ becomes 3x²."
+   },
+   {
+    "heading": "Finding a peak",
+    "body": "At a smooth maximum or minimum the derivative is zero. Set it to zero, solve for x, then check which one you have."
+   }
+  ]
+ },
+ {
+  "subject": "english",
+  "title": "Small words, big marks",
+  "pages": [
+   {
+    "heading": "Since and for",
+    "body": "Use “since” with a starting point: since 2019. Use “for” with a length of time: for five years."
+   },
+   {
+    "heading": "Each, neither, everyone",
+    "body": "These take a singular verb in formal English. Each of the players is ready. Neither of them is late."
+   },
+   {
+    "heading": "Prepositions to memorise",
+    "body": "Good at, interested in, afraid of, depend on, different from. Learn them as pairs, not as rules."
+   }
+  ]
+ },
+ {
+  "subject": "bangla",
+  "title": "কবি ও কাব্য",
+  "pages": [
+   {
+    "heading": "কাজী নজরুল ইসলাম",
+    "body": "অগ্নিবীণা তাঁর প্রথম কাব্যগ্রন্থ, প্রকাশ ১৯২২ সালে। বিখ্যাত কবিতা “বিদ্রোহী” এই গ্রন্থেই আছে।"
+   },
+   {
+    "heading": "রবীন্দ্রনাথ ঠাকুর",
+    "body": "১৯১৩ সালে তিনি সাহিত্যে নোবেল পুরস্কার পান। গীতাঞ্জলি তাঁর সবচেয়ে পরিচিত কাব্যগ্রন্থগুলোর একটি।"
+   },
+   {
+    "heading": "জীবনানন্দ দাশ",
+    "body": "“বনলতা সেন” ও “রূপসী বাংলা” তাঁর দুটি পরিচিত কাব্যগ্রন্থ।"
+   }
+  ]
+ },
+ {
+  "subject": "gk",
+  "title": "Dates every student should know",
+  "pages": [
+   {
+    "heading": "21 February",
+    "body": "International Mother Language Day remembers those who died for Bangla in 1952."
+   },
+   {
+    "heading": "26 March",
+    "body": "Independence Day marks the declaration of independence in 1971."
+   },
+   {
+    "heading": "16 December",
+    "body": "Victory Day marks the end of the Liberation War in 1971."
+   }
+  ]
+ },
+ {
+  "subject": "business",
+  "title": "The accounting equation",
+  "pages": [
+   {
+    "heading": "The balance",
+    "body": "Assets = Liabilities + Owner’s equity. Every transaction keeps both sides equal."
+   },
+   {
+    "heading": "Kinds of assets",
+    "body": "Current assets are cash or things soon turned into cash, such as stock. Land and machinery are non-current assets."
+   },
+   {
+    "heading": "Profit on cost",
+    "body": "Divide profit by cost, then multiply by 100. Buying at 200 and selling at 250 gives 25%."
+   }
+  ]
+ },
+ {
+  "subject": "ict",
+  "title": "Number systems",
+  "pages": [
+   {
+    "heading": "Binary",
+    "body": "Computers use 0 and 1. From the right, each place is worth 1, 2, 4, 8 and so on."
+   },
+   {
+    "heading": "Binary to decimal",
+    "body": "Add the place values where there is a 1. So 1011 is 8 + 2 + 1 = 11."
+   },
+   {
+    "heading": "Bits and bytes",
+    "body": "A bit is one binary digit. Eight bits make one byte."
+   }
+  ]
+ }
+]

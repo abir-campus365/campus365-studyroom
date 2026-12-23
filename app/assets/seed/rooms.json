@@ -1,0 +1,719 @@
+[
+ {
+  "id": "mine",
+  "mine": true,
+  "name": "Moonlight Physics Den",
+  "tags": [
+   "physics",
+   "chemistry",
+   "unit a",
+   "hsc"
+  ],
+  "wall": "#8fb8ff",
+  "icon": "atom",
+  "lng": 90.27019,
+  "lat": 23.87872,
+  "place": "Jahangirnagar University, Savar",
+  "level": 3,
+  "people": [
+   {
+    "name": "RiverFox",
+    "color": "#ffb300",
+    "style": 2
+   },
+   {
+    "name": "MangoOwl",
+    "color": "#7c3aed",
+    "style": 1
+   },
+   {
+    "name": "PaperBee",
+    "color": "#00a9c7",
+    "style": 0
+   },
+   {
+    "name": "MoonDoel",
+    "color": "#00b894",
+    "style": 5
+   },
+   {
+    "name": "RainLeaf",
+    "color": "#ec4899",
+    "style": 4
+   },
+   {
+    "name": "KiteCat",
+    "color": "#ff4d5e",
+    "style": 3
+   }
+  ],
+  "materials": [
+   {
+    "kind": "file",
+    "title": "Vector formula sheet.pdf",
+    "detail": "1.2 MB"
+   },
+   {
+    "kind": "file",
+    "title": "Chapter 4 class notes.pdf",
+    "detail": "3.4 MB"
+   },
+   {
+    "kind": "file",
+    "title": "Organic reactions.pdf",
+    "detail": "2.1 MB"
+   },
+   {
+    "kind": "link",
+    "title": "Projectile motion simulator",
+    "detail": "https://phet.colorado.edu/en/simulations/projectile-motion"
+   },
+   {
+    "kind": "note",
+    "title": "Friday plan",
+    "detail": "Finish Newton’s laws, then race at 9 pm."
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "mine": false,
+  "name": "Unit A Sprint Crew",
+  "tags": [
+   "physics",
+   "chemistry",
+   "math",
+   "unit a"
+  ],
+  "wall": "#ffb199",
+  "icon": "flask",
+  "lng": 90.40193,
+  "lat": 23.72734,
+  "place": "Curzon Hall, Dhaka",
+  "level": 5,
+  "people": [
+   {
+    "name": "TeaBoat",
+    "color": "#0a7cff",
+    "style": 2
+   },
+   {
+    "name": "StarTiger",
+    "color": "#ff7a2f",
+    "style": 1
+   },
+   {
+    "name": "CloudFox",
+    "color": "#ffb300",
+    "style": 0
+   },
+   {
+    "name": "LotusOwl",
+    "color": "#7c3aed",
+    "style": 5
+   },
+   {
+    "name": "RiverDoel",
+    "color": "#00a9c7",
+    "style": 4
+   },
+   {
+    "name": "MangoLeaf",
+    "color": "#00b894",
+    "style": 3
+   },
+   {
+    "name": "PaperCat",
+    "color": "#ec4899",
+    "style": 2
+   },
+   {
+    "name": "MoonBoat",
+    "color": "#ff4d5e",
+    "style": 1
+   },
+   {
+    "name": "RainTiger",
+    "color": "#0a7cff",
+    "style": 0
+   }
+  ],
+  "materials": [
+   {
+    "kind": "file",
+    "title": "Unit A topic checklist.pdf",
+    "detail": "0.8 MB"
+   },
+   {
+    "kind": "file",
+    "title": "Physics short notes.pdf",
+    "detail": "2.9 MB"
+   },
+   {
+    "kind": "file",
+    "title": "Chemistry equations.pdf",
+    "detail": "1.7 MB"
+   },
+   {
+    "kind": "video",
+    "title": "Limits in 12 minutes",
+    "detail": "Sample video"
+   },
+   {
+    "kind": "link",
+    "title": "Periodic table",
+    "detail": "Sample link"
+   }
+  ]
+ },
+ {
+  "id": "med",
+  "mine": false,
+  "name": "Medical Dream Team",
+  "tags": [
+   "medical",
+   "biology",
+   "chemistry"
+  ],
+  "wall": "#8ee6c8",
+  "icon": "leaf",
+  "lng": 90.3957,
+  "lat": 23.7256,
+  "place": "Dhaka Medical College",
+  "level": 6,
+  "people": [
+   {
+    "name": "KiteFox",
+    "color": "#ff7a2f",
+    "style": 5
+   },
+   {
+    "name": "TeaOwl",
+    "color": "#ffb300",
+    "style": 4
+   },
+   {
+    "name": "StarBee",
+    "color": "#7c3aed",
+    "style": 3
+   },
+   {
+    "name": "CloudDoel",
+    "color": "#00a9c7",
+    "style": 2
+   },
+   {
+    "name": "LotusLeaf",
+    "color": "#00b894",
+    "style": 1
+   },
+   {
+    "name": "RiverBoat",
+    "color": "#ec4899",
+    "style": 0
+   },
+   {
+    "name": "MangoTiger",
+    "color": "#ff4d5e",
+    "style": 5
+   },
+   {
+    "name": "PaperFox",
+    "color": "#0a7cff",
+    "style": 4
+   },
+   {
+    "name": "MoonOwl",
+    "color": "#ff7a2f",
+    "style": 3
+   }
+  ],
+  "materials": [
+   {
+    "kind": "file",
+    "title": "Cell biology diagrams.pdf",
+    "detail": "4.2 MB"
+   },
+   {
+    "kind": "file",
+    "title": "Human body systems.pdf",
+    "detail": "5.0 MB"
+   },
+   {
+    "kind": "note",
+    "title": "Library rule",
+    "detail": "Ten questions before chatting."
+   }
+  ]
+ },
+ {
+  "id": "math",
+  "mine": false,
+  "name": "Engineering Math Lab",
+  "tags": [
+   "engineering",
+   "math",
+   "physics"
+  ],
+  "wall": "#c3a6ff",
+  "icon": "pi",
+  "lng": 90.39113,
+  "lat": 23.72702,
+  "place": "BUET, Dhaka",
+  "level": 5,
+  "people": [
+   {
+    "name": "RainBee",
+    "color": "#ffb300",
+    "style": 2
+   },
+   {
+    "name": "KiteDoel",
+    "color": "#7c3aed",
+    "style": 1
+   },
+   {
+    "name": "TeaLeaf",
+    "color": "#00a9c7",
+    "style": 0
+   },
+   {
+    "name": "StarCat",
+    "color": "#00b894",
+    "style": 5
+   },
+   {
+    "name": "CloudBoat",
+    "color": "#ec4899",
+    "style": 4
+   },
+   {
+    "name": "LotusTiger",
+    "color": "#ff4d5e",
+    "style": 3
+   },
+   {
+    "name": "RiverOwl",
+    "color": "#0a7cff",
+    "style": 2
+   },
+   {
+    "name": "MangoBee",
+    "color": "#ff7a2f",
+    "style": 1
+   }
+  ],
+  "materials": [
+   {
+    "kind": "file",
+    "title": "Calculus practice.pdf",
+    "detail": "2.2 MB"
+   },
+   {
+    "kind": "file",
+    "title": "Matrix tricks.pdf",
+    "detail": "0.9 MB"
+   },
+   {
+    "kind": "video",
+    "title": "Integration by parts",
+    "detail": "Sample video"
+   }
+  ]
+ },
+ {
+  "id": "ban",
+  "mine": false,
+  "name": "বাংলা ও GK আড্ডা",
+  "tags": [
+   "bangla",
+   "gk",
+   "unit b"
+  ],
+  "wall": "#ff9fae",
+  "icon": "book",
+  "lng": 90.39748,
+  "lat": 23.73003,
+  "place": "Bangla Academy, Dhaka",
+  "level": 4,
+  "people": [
+   {
+    "name": "PaperDoel",
+    "color": "#ffb300",
+    "style": 0
+   },
+   {
+    "name": "MoonLeaf",
+    "color": "#7c3aed",
+    "style": 5
+   },
+   {
+    "name": "RainCat",
+    "color": "#00a9c7",
+    "style": 4
+   },
+   {
+    "name": "KiteBoat",
+    "color": "#00b894",
+    "style": 3
+   },
+   {
+    "name": "TeaTiger",
+    "color": "#ec4899",
+    "style": 2
+   },
+   {
+    "name": "StarFox",
+    "color": "#ff4d5e",
+    "style": 1
+   },
+   {
+    "name": "CloudOwl",
+    "color": "#0a7cff",
+    "style": 0
+   },
+   {
+    "name": "LotusBee",
+    "color": "#ff7a2f",
+    "style": 5
+   }
+  ],
+  "materials": [
+   {
+    "kind": "file",
+    "title": "সাহিত্য নোট.pdf",
+    "detail": "1.5 MB"
+   },
+   {
+    "kind": "note",
+    "title": "আজকের বিষয়",
+    "detail": "কবি ও কাব্যগ্রন্থ"
+   }
+  ]
+ },
+ {
+  "id": "eng",
+  "mine": false,
+  "name": "English Café",
+  "tags": [
+   "english",
+   "unit b",
+   "vocabulary"
+  ],
+  "wall": "#ffb8de",
+  "icon": "abc",
+  "lng": 88.6369,
+  "lat": 24.36889,
+  "place": "University of Rajshahi",
+  "level": 4,
+  "people": [
+   {
+    "name": "RiverLeaf",
+    "color": "#ffb300",
+    "style": 4
+   },
+   {
+    "name": "MangoCat",
+    "color": "#7c3aed",
+    "style": 3
+   },
+   {
+    "name": "PaperBoat",
+    "color": "#00a9c7",
+    "style": 2
+   },
+   {
+    "name": "MoonTiger",
+    "color": "#00b894",
+    "style": 1
+   },
+   {
+    "name": "RainFox",
+    "color": "#ec4899",
+    "style": 0
+   },
+   {
+    "name": "KiteOwl",
+    "color": "#ff4d5e",
+    "style": 5
+   },
+   {
+    "name": "TeaBee",
+    "color": "#0a7cff",
+    "style": 4
+   }
+  ],
+  "materials": [
+   {
+    "kind": "file",
+    "title": "200 useful words.pdf",
+    "detail": "0.6 MB"
+   },
+   {
+    "kind": "link",
+    "title": "Grammar guide",
+    "detail": "Sample link"
+   }
+  ]
+ },
+ {
+  "id": "biz",
+  "mine": false,
+  "name": "Commerce Corner",
+  "tags": [
+   "business",
+   "unit c",
+   "accounting"
+  ],
+  "wall": "#ffe08a",
+  "icon": "coin",
+  "lng": 91.7877,
+  "lat": 22.47162,
+  "place": "University of Chittagong",
+  "level": 2,
+  "people": [
+   {
+    "name": "StarDoel",
+    "color": "#ff7a2f",
+    "style": 3
+   },
+   {
+    "name": "CloudLeaf",
+    "color": "#ffb300",
+    "style": 2
+   },
+   {
+    "name": "LotusCat",
+    "color": "#7c3aed",
+    "style": 1
+   },
+   {
+    "name": "RiverTiger",
+    "color": "#00a9c7",
+    "style": 0
+   },
+   {
+    "name": "MangoFox",
+    "color": "#00b894",
+    "style": 5
+   }
+  ],
+  "materials": [
+   {
+    "kind": "file",
+    "title": "Accounting basics.pdf",
+    "detail": "1.1 MB"
+   },
+   {
+    "kind": "file",
+    "title": "Ratio analysis.pdf",
+    "detail": "0.7 MB"
+   }
+  ]
+ },
+ {
+  "id": "ict",
+  "mine": false,
+  "name": "ICT Night Shift",
+  "tags": [
+   "ict",
+   "hsc",
+   "programming"
+  ],
+  "wall": "#a9b4ff",
+  "icon": "code",
+  "lng": 91.83169,
+  "lat": 24.91995,
+  "place": "SUST, Sylhet",
+  "level": 3,
+  "people": [
+   {
+    "name": "PaperOwl",
+    "color": "#ec4899",
+    "style": 4
+   },
+   {
+    "name": "MoonBee",
+    "color": "#ff4d5e",
+    "style": 3
+   },
+   {
+    "name": "RainDoel",
+    "color": "#0a7cff",
+    "style": 2
+   },
+   {
+    "name": "KiteLeaf",
+    "color": "#ff7a2f",
+    "style": 1
+   },
+   {
+    "name": "TeaCat",
+    "color": "#ffb300",
+    "style": 0
+   },
+   {
+    "name": "StarBoat",
+    "color": "#7c3aed",
+    "style": 5
+   },
+   {
+    "name": "CloudTiger",
+    "color": "#00a9c7",
+    "style": 4
+   }
+  ],
+  "materials": [
+   {
+    "kind": "file",
+    "title": "Number systems.pdf",
+    "detail": "1.0 MB"
+   },
+   {
+    "kind": "video",
+    "title": "HTML in one sitting",
+    "detail": "Sample video"
+   }
+  ]
+ },
+ {
+  "id": "quiet",
+  "mine": false,
+  "name": "Silent Library",
+  "tags": [
+   "focus",
+   "silent",
+   "all subjects"
+  ],
+  "wall": "#9be4f2",
+  "icon": "quiet",
+  "lng": 90.39485,
+  "lat": 23.73388,
+  "place": "University of Dhaka",
+  "level": 6,
+  "people": [
+   {
+    "name": "LotusFox",
+    "color": "#00b894",
+    "style": 3
+   },
+   {
+    "name": "RiverBee",
+    "color": "#ec4899",
+    "style": 2
+   },
+   {
+    "name": "MangoDoel",
+    "color": "#ff4d5e",
+    "style": 1
+   },
+   {
+    "name": "PaperLeaf",
+    "color": "#0a7cff",
+    "style": 0
+   },
+   {
+    "name": "MoonCat",
+    "color": "#ff7a2f",
+    "style": 5
+   },
+   {
+    "name": "RainBoat",
+    "color": "#ffb300",
+    "style": 4
+   },
+   {
+    "name": "KiteTiger",
+    "color": "#7c3aed",
+    "style": 3
+   },
+   {
+    "name": "TeaFox",
+    "color": "#00a9c7",
+    "style": 2
+   },
+   {
+    "name": "StarOwl",
+    "color": "#00b894",
+    "style": 1
+   }
+  ],
+  "materials": [
+   {
+    "kind": "note",
+    "title": "House rule",
+    "detail": "No chat. Just focus."
+   },
+   {
+    "kind": "file",
+    "title": "Study planner.pdf",
+    "detail": "0.3 MB"
+   },
+   {
+    "kind": "file",
+    "title": "Weekly tracker.pdf",
+    "detail": "0.3 MB"
+   }
+  ]
+ },
+ {
+  "id": "khu",
+  "mine": false,
+  "name": "Khulna Study Circle",
+  "tags": [
+   "biology",
+   "english",
+   "hsc"
+  ],
+  "wall": "#8ee6c8",
+  "icon": "leaf",
+  "lng": 89.53524,
+  "lat": 22.8036,
+  "place": "Khulna University",
+  "level": 4,
+  "people": [
+   {
+    "name": "CloudBee",
+    "color": "#ec4899",
+    "style": 0
+   },
+   {
+    "name": "LotusDoel",
+    "color": "#ff4d5e",
+    "style": 5
+   },
+   {
+    "name": "RiverCat",
+    "color": "#0a7cff",
+    "style": 4
+   },
+   {
+    "name": "MangoBoat",
+    "color": "#ff7a2f",
+    "style": 3
+   },
+   {
+    "name": "PaperTiger",
+    "color": "#ffb300",
+    "style": 2
+   },
+   {
+    "name": "MoonFox",
+    "color": "#7c3aed",
+    "style": 1
+   }
+  ],
+  "materials": [
+   {
+    "kind": "file",
+    "title": "Plant biology notes.pdf",
+    "detail": "2.0 MB"
+   },
+   {
+    "kind": "note",
+    "title": "Meet at 7",
+    "detail": "Biology first, then grammar."
+   }
+  ]
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "d1",
+  "kind": "doubt",
+  "subject": "physics",
+  "author": "TeaBee",
+  "votes": 12,
+  "hoursAgo": 2,
+  "text": "Why is acceleration not zero at the top of a throw?",
+  "replies": [
+   {
+    "author": "MoonOwl",
+    "text": "Because gravity never switches off. Only the velocity is zero for that instant."
+   }
+  ],
+  "solved": true
+ },
+ {
+  "id": "d2",
+  "kind": "doubt",
+  "subject": "chemistry",
+  "author": "RainCat",
+  "votes": 7,
+  "hoursAgo": 5,
+  "text": "Is a pH 3 solution twice as acidic as pH 6?",
+  "replies": [],
+  "solved": false
+ },
+ {
+  "id": "d3",
+  "kind": "doubt",
+  "subject": "math",
+  "author": "KiteFox",
+  "votes": 9,
+  "hoursAgo": 9,
+  "text": "When should I use integration by parts instead of substitution?",
+  "replies": [
+   {
+    "author": "StarDoel",
+    "text": "Try substitution first. If you see a product like x times eˣ, use parts."
+   }
+  ],
+  "solved": false
+ },
+ {
+  "id": "d4",
+  "kind": "doubt",
+  "subject": "biology",
+  "author": "LotusLeaf",
+  "votes": 5,
+  "hoursAgo": 20,
+  "text": "What is the difference between mitosis and meiosis in one line?",
+  "replies": [
+   {
+    "author": "PaperOwl",
+    "text": "Mitosis makes two identical cells. Meiosis makes four cells with half the chromosomes."
+   }
+  ],
+  "solved": true
+ },
+ {
+  "id": "d5",
+  "kind": "doubt",
+  "subject": "english",
+  "author": "MangoTiger",
+  "votes": 4,
+  "hoursAgo": 26,
+  "text": "“Neither of them is” or “neither of them are”?",
+  "replies": [],
+  "solved": false
+ },
+ {
+  "id": "d6",
+  "kind": "doubt",
+  "subject": "gk",
+  "author": "CloudFox",
+  "votes": 6,
+  "hoursAgo": 30,
+  "text": "How do you remember important dates without mixing them up?",
+  "replies": [
+   {
+    "author": "TeaBoat",
+    "text": "I put each date on a flash card with one picture in my head."
+   }
+  ],
+  "solved": false
+ },
+ {
+  "id": "d7",
+  "kind": "doubt",
+  "subject": "business",
+  "author": "RiverLeaf",
+  "votes": 3,
+  "hoursAgo": 12,
+  "text": "Is machinery ever a current asset?",
+  "replies": [],
+  "solved": false
+ },
+ {
+  "id": "d8",
+  "kind": "doubt",
+  "subject": "ict",
+  "author": "StarBee",
+  "votes": 5,
+  "hoursAgo": 7,
+  "text": "What is a quick way to turn binary into decimal?",
+  "replies": [
+   {
+    "author": "KiteOwl",
+    "text": "Write 8, 4, 2, 1 above the digits and add the ones that are on."
+   }
+  ],
+  "solved": true
+ },
+ {
+  "id": "s1",
+  "kind": "suggestion",
+  "subject": null,
+  "author": "MoonBoat",
+  "votes": 18,
+  "hoursAgo": 6,
+  "text": "Can we have a silent hour every night from 9 to 10?",
+  "replies": [
+   {
+    "author": "RainTiger",
+    "text": "Yes please. Fridays too."
+   }
+  ],
+  "solved": false
+ },
+ {
+  "id": "s2",
+  "kind": "suggestion",
+  "subject": null,
+  "author": "PaperFox",
+  "votes": 11,
+  "hoursAgo": 28,
+  "text": "Please add more Bangla literature notes.",
+  "replies": [],
+  "solved": false
+ }
+]
